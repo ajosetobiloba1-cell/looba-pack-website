@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - My Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .about-content {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-content h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">My Blog</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="posts.html">Posts</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">About Me</h1>
+            <p class="fade-in-delay">Get to know me better</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="about-content slide-up">
+            <h2>Welcome!</h2>
+            <p>
+                I'm a passionate web developer and content creator dedicated to sharing knowledge about modern web development. 
+                With years of experience in HTML, CSS, and JavaScript, I love helping others learn and grow in this field.
+            </p>
+            <h2>My Mission</h2>
+            <p>
+                Through this blog, I aim to make web development accessible to everyone. Whether you're a complete beginner or 
+                looking to enhance your skills, you'll find valuable insights and practical examples here.
+            </p>
+            <h2>What You'll Find Here</h2>
+            <p>
+                Articles covering web fundamentals, modern frameworks, design principles, and best practices. 
+                I also share tips, tricks, and solutions to common problems in web development.
+            </p>
+            <h2>Let's Connect</h2>
+            <p>
+                Have questions or suggestions? Feel free to <a href="contact.html">contact me</a> anytime. 
+                I'd love to hear from you!
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Blog. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
